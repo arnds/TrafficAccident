@@ -1,0 +1,108 @@
+name: traffic-analyzer
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - cpuonly=2.0
+  - blas=1.0=mkl
+  - mkl=2023.1.0
+  - mkl-service=2.4.0
+  - mkl_fft=1.3.11
+  - mkl_random=1.2.8
+  - intel-openmp=2023.1.0
+  - numpy=2.2.6
+  - pip:
+      # Flask and Web Framework
+      - flask==3.0.3
+      - flask-cors==4.0.1
+      - werkzeug==3.1.3
+      
+      # OpenAI and AI
+      - openai==1.43.0
+      - pydantic==2.11.8
+      - pydantic-core==2.33.2
+      
+      # Environment and Configuration
+      - python-dotenv==1.0.1
+      
+      # Computer Vision and Image Processing
+      - opencv-python==4.12.0.88
+      - scipy==1.16.2
+      - scikit-image==0.25.2
+      - pillow==11.3.0
+      - imageio==2.37.0
+      - tifffile==2025.9.9
+      - lazy-loader==0.4
+      
+      # YOLO and Object Detection
+      - ultralytics==8.3.199
+      - ultralytics-thop==2.0.17
+      
+      # Tracking and Filtering
+      - lapx==0.5.12
+      - filterpy==1.4.5
+      
+      # ONNX Runtime
+      - onnxruntime==1.22.1
+      - flatbuffers==25.2.10
+      
+      # HTTP and Network
+      - requests==2.32.5
+      - httpx==0.28.1
+      - httpcore==1.0.9
+      - urllib3==2.5.0
+      - certifi==2025.8.3
+      - charset-normalizer==3.4.3
+      - idna==3.10
+      
+      # Utilities
+      - matplotlib==3.10.6
+      - pyyaml==6.0.2
+      - psutil==7.0.0
+      - polars==1.33.1
+      - tqdm==4.67.1
+      - colorama==0.4.6
+      - click==8.2.1
+      - packaging==25.0
+      - six==1.17.0
+      - python-dateutil==2.9.0.post0
+      
+      # Async and Concurrency
+      - anyio==4.10.0
+      - sniffio==1.3.1
+      
+      # JSON and Data Processing
+      - annotated-types==0.7.0
+      - typing-inspection==0.4.1
+      
+      # System and OS
+      - distro==1.9.0
+      - humanfriendly==10.0
+      - coloredlogs==15.0.1
+      - pyreadline3==3.5.4
+      
+      # Mathematical and Scientific
+      - sympy==1.13.1
+      - mpmath==1.3.0
+      - networkx==3.5
+      
+      # Plotting and Visualization
+      - contourpy==1.3.3
+      - cycler==0.12.1
+      - fonttools==4.59.2
+      - kiwisolver==1.4.9
+      - pyparsing==3.2.4
+      
+      # Template Engine
+      - jinja2==3.1.6
+      - markupsafe==3.0.2
+      - itsdangerous==2.2.0
+      - blinker==1.9.0
+      
+      # File System
+      - fsspec==2025.9.0
